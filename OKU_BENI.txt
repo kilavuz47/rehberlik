@@ -1,0 +1,10 @@
+GAZİ ORTAOKULU REHBERLİK SİSTEMİ - PWA KURULUMU
+================================================
+
+1. Bu ZIP dosyasını klasöre çıkarın.
+2. 'index.html' dosyasını Not Defteri ile açın.
+3. 'APPS_SCRIPT_EXEC_LINKINIZ' yazan yere kendi Google Apps Script web uygulaması (/exec) bağlantınızı yapıştırıp kaydedin.
+4. Tüm klasörü (index.html, manifest.json, sw.js, icon-192.png, icon-512.png) doğrudan:
+   - Netlify Drop (app.netlify.com/drop) üzerine sürükleyip bırakın, VEYA
+   - GitHub Pages deponuza yükleyin.
+5. Oluşan adresi cep telefonunuzda veya bilgisayarda açtığınızda 'Uygulamayı Yükle' butonu ve ikon otomatik görünecektir.

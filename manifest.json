@@ -1,0 +1,24 @@
+{
+  "name": "Gazi Ortaokulu Rehberlik Sistemi",
+  "short_name": "Gazi Rehberlik",
+  "description": "Gazi Ortaokulu Rehberlik, RİBA, Risk Haritası, Ayın Seçimleri ve Oturma Planı Sistemi",
+  "start_url": "./index.html?page=panel",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef1f6",
+  "theme_color": "#1a4d8c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
